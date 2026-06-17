@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEAR</title>
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#e8c97a">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="BEAR">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="apple-touch-startup-image" href="assets/apple-touch-icon.png">
+
+    <meta name="application-name" content="BEAR">
+
+    <link rel="apple-touch-icon" href="assets/icon-192.png">
+</head>
+
+<body>
+
+    <header>
+        <h1>BEAR</h1>
+        <p>Películas con "Bear" en el título</p>
+    </header>
+
+    <section id="filtros">
+        <h2>Filtrar por año</h2>
+        <div class="botones-decada">
+            <button class="btn-decada activo" data-decada="todas" onclick="seleccionarDecada(this)">Todas</button>
+            <button class="btn-decada" data-decada="1980" onclick="seleccionarDecada(this)">1980s</button>
+            <button class="btn-decada" data-decada="1990" onclick="seleccionarDecada(this)">1990s</button>
+            <button class="btn-decada" data-decada="2000" onclick="seleccionarDecada(this)">2000s</button>
+            <button class="btn-decada" data-decada="2010" onclick="seleccionarDecada(this)">2010s</button>
+            <button class="btn-decada" data-decada="2020" onclick="seleccionarDecada(this)">2020s</button>
+        </div>
+    </section>
+
+    <p id="contador"></p>
+
+    <div id="galeria"></div>
+
+    <script src="js/app.js"></script>
+
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./sw.js")
+                    .then(() => console.log("Service Worker registrado ✓"))
+                    .catch(err => console.error("Error SW:", err));
+            });
+        }
+    </script>
+
+    <script>
+        if ("serviceWorker" in navigation) {
+            window.addEventListener("load", () => {
+                navigation.serviceWorker.register("./sw.js")
+                    .then(() => console.log("Service Worker registrado"))
+                    .catch(err => console.error("Error SW:", err));
+            });
+        } else {
+            console.log("Service Worker no soportado en este navegador");
+        }
+    </script>
+
+</body>
+
+</html>
