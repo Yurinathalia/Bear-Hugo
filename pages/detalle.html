@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de la película | BEAR</title>
+
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>BEAR</h1>
+        <p>Detalle de la película</p>
+    </header>
+
+    <main class="detalle-container">
+
+        <section class="detalle-poster">
+
+            <img id="poster" src="" alt="Poster de la película">
+
+        </section>
+
+        <section class="detalle-info">
+
+            <h2 id="titulo">Título</h2>
+
+            <div class="info-grid">
+
+                <div class="dato">
+                    <span class="etiqueta">ID</span>
+                    <span id="id"></span>
+                </div>
+
+                <div class="dato">
+                    <span class="etiqueta">País</span>
+                    <span id="pais"></span>
+                </div>
+
+                <div class="dato">
+                    <span class="etiqueta">Fecha de estreno</span>
+                    <span id="fecha"></span>
+                </div>
+
+                <div class="dato">
+                    <span class="etiqueta">Idioma</span>
+                    <span id="idioma"></span>
+                </div>
+
+                <div class="dato">
+                    <span class="etiqueta">Director</span>
+                    <span id="director"></span>
+                </div>
+
+                <div class="dato">
+                    <span class="etiqueta">Actores</span>
+                    <span id="actores"></span>
+                </div>
+
+                <div class="dato">
+                    <span class="etiqueta">Género</span>
+                    <span id="genero"></span>
+                </div>
+
+                <div class="dato">
+                    <span class="etiqueta">Duración</span>
+                    <span id="duracion"></span>
+                </div>
+
+            </div>
+
+            <div class="sinopsis">
+
+                <h3>Sinopsis</h3>
+
+                <p id="descripcion"></p>
+
+            </div>
+
+            <div class="botones">
+
+                <button onclick="window.location.href='../index.html'">
+                    ← Volver al catálogo
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../js/app.js"></script>
+
+</body>
+
+</html>
